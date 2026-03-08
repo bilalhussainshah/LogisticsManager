@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35229.62
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticsManager", "LogisticsManager.csproj", "{29664D37-D15E-4F36-81EF-AB6256BB823D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29664D37-D15E-4F36-81EF-AB6256BB823D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29664D37-D15E-4F36-81EF-AB6256BB823D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29664D37-D15E-4F36-81EF-AB6256BB823D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29664D37-D15E-4F36-81EF-AB6256BB823D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {945E15FB-14CC-405F-9701-C49E588D0DA2}
+	EndGlobalSection
+EndGlobal
